@@ -35,12 +35,6 @@ for (const relativePath of files) {
 await cp(resolve(root, "sample-assets"), resolve(output, "sample-assets"), { recursive: true });
 await cp(resolve(root, "media"), resolve(output, "media"), { recursive: true });
 
-await writeFile(resolve(output, "_redirects"), [
-  "/project /project.html 200",
-  "/studio /studio.html 200",
-  "",
-].join("\n"), "utf8");
-
 await writeFile(resolve(output, "_headers"), [
   "/*",
   "  X-Content-Type-Options: nosniff",
