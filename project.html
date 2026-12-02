@@ -3,270 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="BAMOR — UCL团队响应式空间研究与其后的个人设计素材工作台延伸。" />
-    <title>BAMOR · 响应式空间项目展示</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%233A230A'/%3E%3Cpath d='M18 14h18c9 0 14 4 14 12 0 5-3 8-7 10 6 1 9 5 9 11 0 9-6 13-16 13H18V14zm10 9v10h7c4 0 6-2 6-5s-2-5-6-5h-7zm0 18v10h8c4 0 6-2 6-5s-2-5-6-5h-8z' fill='%23ffffff'/%3E%3C/svg%3E" />
+    <meta name="description" content="BAMOR 响应式空间研究：从背景、先例与用户体验，到双模态交互、安全恢复和个人成果。" />
+    <title>BAMOR · 响应式空间研究</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23000000'/%3E%3Cpath d='M18 14h18c9 0 14 4 14 12 0 5-3 8-7 10 6 1 9 5 9 11 0 9-6 13-16 13H18V14zm10 9v10h7c4 0 6-2 6-5s-2-5-6-5h-7zm0 18v10h8c4 0 6-2 6-5s-2-5-6-5h-8z' fill='%23ffffff'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="project.css" />
   </head>
-  <body>
-    <a class="skip-link" href="#project-story">跳到项目内容 / Skip to project</a>
+  <body id="top">
+    <a class="home-mark" href="/" aria-label="回到 BAMOR 首页">
+      <span class="home-mark__logo">BAMOR</span>
+      <span class="home-mark__label">回到首页</span>
+    </a>
 
-    <header class="project-header">
-      <a class="wordmark" href="#top" aria-label="返回BAMOR项目展示顶部">
-        <span>BAMOR</span>
-        <small>Responsive spatial research</small>
-      </a>
-      <nav class="view-switch" aria-label="页面切换 / View switch">
-        <a href="/">双入口首页 <span>Start</span></a>
-        <a class="is-current" href="project" aria-current="page">项目展示 <span>Project</span></a>
-        <a href="studio">素材工作台 <span>Workbench</span></a>
-      </nav>
-      <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">
-        动效开启 <span>Motion on</span>
-      </button>
-    </header>
+    <main class="portfolio" aria-label="BAMOR 项目作品集">
+      <h1 class="sr-only">BAMOR 响应式空间研究</h1>
 
-    <aside class="chapter-rail" aria-label="项目章节 / Project chapters">
-      <div class="chapter-progress" aria-hidden="true"><span id="chapter-progress-bar"></span></div>
-      <p><span id="chapter-current">01</span> / 05</p>
-      <nav>
-        <a href="#context" data-chapter-link="context" class="is-active"><span>01</span>背景与需求</a>
-        <a href="#material" data-chapter-link="material"><span>02</span>材料与结构</a>
-        <a href="#behaviour" data-chapter-link="behaviour"><span>03</span>行为与交互</a>
-        <a href="#iteration" data-chapter-link="iteration"><span>04</span>迭代与取舍</a>
-        <a href="#outcome" data-chapter-link="outcome"><span>05</span>成果与延伸</a>
-      </nav>
-    </aside>
-
-    <main id="project-story">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-copy reveal-block">
-          <p class="eyebrow">UCL team research · 2025—2026</p>
-          <h1 id="hero-title">让空间对身体、音乐与环境状态作出回应。</h1>
-          <p class="hero-en" lang="en">A material-led exploration of spaces that respond to bodies, music and changing environmental states.</p>
-          <p class="hero-summary">BAMOR 面向小型表演与展陈语境，探索可感知输入、可控制形变并能现场搭建的响应式空间。项目从切割图案、构型与竹材原型一路推进到行为状态与数字界面。</p>
-          <p class="translation" lang="en">BAMOR explores responsive spatial structures for small-scale performance and exhibition settings: sensing input, controlling deformation, and translating physical states into an interface that can be configured and discussed.</p>
-          <div class="hero-actions">
-            <a class="primary-link" href="#five-stage-preview">阅读项目过程 <span>Read the process ↓</span></a>
-            <a class="secondary-link" href="studio">进入素材工作台 <span>Open workbench ↗</span></a>
-          </div>
-        </div>
-
-        <figure class="hero-media reveal-media" id="hero-media">
-          <div class="hero-media-frame" id="hero-media-frame">
-            <img src="sample-assets/a07_t2final_p027.png" alt="BAMOR竹构与网格壳体原型项目页，画面中是四支腿弧形结构和网格表皮" />
-          </div>
-          <figcaption>
-            <span>竹构与网格壳体研究原型</span>
-            <span lang="en">Bamboo structure and gridshell research prototype</span>
-          </figcaption>
-        </figure>
+      <section class="portfolio-segment" aria-label="项目定义、背景、核心挑战与先例分析">
+        <img src="media/portfolio/bamor-portfolio-01.png" width="1920" height="3640" alt="BAMOR是什么、背景与核心挑战，以及先例分析的项目版面" decoding="async" fetchpriority="high" />
       </section>
 
-      <section class="story-trail reveal-block" id="five-stage-preview" aria-labelledby="trail-title">
-        <div class="trail-heading">
-          <div>
-            <p class="eyebrow">A material story in five frames</p>
-            <h2 id="trail-title">沿着实验路径预览项目</h2>
-            <p lang="en">Move through the field to reveal five project pages in sequence—from material studies to responsive behaviour.</p>
-          </div>
-          <p class="trail-instruction">移动、点击、轻触或使用键盘切换阶段<br /><span lang="en">Move, click, tap, or use the keyboard</span></p>
-        </div>
-        <div class="trail-field" id="trail-field">
-          <figure class="trail-preview" id="trail-preview" aria-live="polite">
-            <img id="trail-image" src="sample-assets/a03_t1final_p024.png" alt="两支腿、三支腿与四支腿的早期构型原型" />
-            <figcaption><strong id="trail-caption">问题与目标</strong><span id="trail-description">早期构型原型将空间需求转化为可搭建的支撑问题。</span></figcaption>
-          </figure>
-          <ol class="trail-stages" aria-label="BAMOR五阶段实验路径">
-            <li><button type="button" data-trail-stage="0" aria-current="step"><i></i><strong>问题与目标</strong><span>Problem &amp; Aim</span></button></li>
-            <li><button type="button" data-trail-stage="1"><i></i><strong>材料试验</strong><span>Material Studies</span></button></li>
-            <li><button type="button" data-trail-stage="2"><i></i><strong>结构取舍</strong><span>Structural Decisions</span></button></li>
-            <li><button type="button" data-trail-stage="3"><i></i><strong>交互行为</strong><span>Responsive Behaviour</span></button></li>
-            <li><button type="button" data-trail-stage="4"><i></i><strong>原型证据</strong><span>Prototype Evidence</span></button></li>
-          </ol>
-        </div>
+      <section class="portfolio-segment" aria-label="先例机会、用户洞察与体验策略">
+        <img src="media/portfolio/bamor-portfolio-02.png" width="1920" height="4000" alt="先例机会、关键用户、现状旅程与体验目标的项目版面" loading="lazy" decoding="async" />
       </section>
 
-      <section class="project-section section-context" id="context" data-chapter="context">
-        <header class="section-heading reveal-block">
-          <p class="chapter-no">01 / Context &amp; need</p>
-          <h2>项目背景与空间需求</h2>
-          <p class="translation" lang="en">Context and the spatial need</p>
-        </header>
-        <div class="context-grid">
-          <article class="context-statement reveal-block">
-            <p class="context-question">静态布景难以随表演者、音乐与场景状态变化。</p>
-            <p class="translation" lang="en">Static scenery does not readily change with a performer, music or a scene.</p>
-            <ol class="research-directions">
-              <li><span>01</span><strong>材料能否产生可控形变？</strong></li>
-              <li><span>02</span><strong>构型能否形成可搭建的空间？</strong></li>
-              <li><span>03</span><strong>行为能否被描述、配置与比较？</strong></li>
-            </ol>
-          </article>
-          <dl class="fact-ledger reveal-block">
-            <div><dt>项目性质</dt><dd>UCL AD（RC2）Team1 Research-Bamor<br /><span lang="en">Team research, 2025—2026</span></dd></div>
-            <div><dt>研究阶段</dt><dd>T1 木板切割与构型；T2 竹构、网格壳体与行为状态<br /><span lang="en">T1 plywood kerfing and configurations; T2 bamboo, gridshell studies and behaviour states</span></dd></div>
-            <div><dt>可见证据</dt><dd><a href="#material">木板切缝与构型对照</a>、<a href="#behaviour">行为状态与界面</a>、<a href="#outcome">研究原型与展览分支</a><br /><span lang="en">Material tests, configuration comparisons, responsive states and prototype evidence</span></dd></div>
-            <div><dt>使用场景与设计取舍</dt><dd>面向装置设计、现场搭建与空间体验；材料约束、支撑连接和传感器输入共同影响方案优先级。当前证据支持团队研究过程与原型，不据此推定个人独立完成全部成果。<br /><span lang="en">For installation design, on-site assembly and spatial experience. Material constraints, connections and sensor inputs shaped priorities; the evidence represents team research.</span></dd></div>
-          </dl>
-        </div>
+      <section class="portfolio-segment" aria-label="解决方案架构与双模态交互原型">
+        <img src="media/portfolio/bamor-portfolio-03.png" width="1920" height="4000" alt="解决方案架构、双模态交互逻辑与装置响应的项目版面" loading="lazy" decoding="async" />
       </section>
 
-      <section class="project-section" id="material" data-chapter="material">
-        <header class="section-heading reveal-block">
-          <p class="chapter-no">02 / Material &amp; structure</p>
-          <h2>材料形变如何变成构型决策。</h2>
-          <p class="translation" lang="en">How material deformation informed configuration decisions.</p>
-        </header>
-
-        <div class="archive-shell reveal-block">
-          <div class="archive-index" role="tablist" aria-label="T1实验档案">
-            <button type="button" role="tab" aria-selected="true" data-archive="patterns">01 <span>切割图案目录</span><small>Pattern catalogue</small></button>
-            <button type="button" role="tab" aria-selected="false" data-archive="bending">02 <span>弯曲与扭转比较</span><small>Bending &amp; twisting</small></button>
-            <button type="button" role="tab" aria-selected="false" data-archive="legs">03 <span>2/3/4支腿原型</span><small>Leg configurations</small></button>
-            <button type="button" role="tab" aria-selected="false" data-archive="evaluation">04 <span>构型评价表</span><small>Evaluation sheet</small></button>
-          </div>
-          <figure class="archive-viewer" role="tabpanel" tabindex="0">
-            <div class="archive-image-mask"><img id="archive-image" src="sample-assets/a01_t1final_p018.png" alt="11类切割图案目录项目页" /></div>
-            <figcaption id="archive-caption">
-              <strong>11类切割图案目录</strong>
-              <span>木板切缝形变试验</span>
-              <span lang="en">Eleven kerf-pattern families compared through deformation tests.</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="comparison-report reveal-block" aria-labelledby="comparison-title">
-          <div>
-            <p class="eyebrow">Configuration comparison</p>
-            <h3 id="comparison-title">项目页记录的2 / 3 / 4支腿构型评价</h3>
-            <p>十一项构型评价用于记录方案取舍；这些比较分数不代表独立的工程性能认证。</p>
-            <p class="translation" lang="en">These totals reproduce the eleven-criterion comparison shown in the T1 presentation. They document a design decision; they are not independent structural certification.</p>
-          </div>
-          <div class="score-comparison" aria-label="构型总分">
-            <div style="--score: 20"><span>2-leg</span><strong>20</strong><i></i></div>
-            <div class="is-emphasized" style="--score: 39"><span>3-leg</span><strong>39</strong><i></i></div>
-            <div style="--score: 37"><span>4-leg</span><strong>37</strong><i></i></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="project-section section-behaviour" id="behaviour" data-chapter="behaviour">
-        <header class="section-heading reveal-block">
-          <p class="chapter-no">03 / Behaviour &amp; interaction</p>
-          <h2>把空间变化写成可比较的状态。</h2>
-          <p class="translation" lang="en">Turning spatial change into states that can be compared.</p>
-        </header>
-
-        <div class="behaviour-visuals reveal-block">
-          <figure>
-            <img src="sample-assets/a06_t2final_p022.png" alt="Awake行为状态测量项目页，包含实体竹构照片、几何示意和参数" />
-            <figcaption>Awake 状态：实体形变、几何示意与参数对照</figcaption>
-          </figure>
-          <figure>
-            <img src="sample-assets/a08_t2final_p030.png" alt="Unity三维交互界面项目页，标注视角、环境参数、状态和颜色控制区域" />
-            <figcaption>Unity 界面：视角、环境、状态与颜色配置</figcaption>
-          </figure>
-        </div>
-
-        <div class="state-report reveal-block">
-          <div class="state-report-heading">
-            <div>
-              <p class="eyebrow">56 traceable records</p>
-              <h3>4类状态 × 每类14个原参数</h3>
-              <p>保留C / R / H / D原符号和米制数值；参数定义及原测量日期在当前资料中待核。</p>
-            </div>
-            <div class="state-tabs" role="tablist" aria-label="行为状态">
-              <button type="button" role="tab" aria-selected="true" data-state="Awake">Awake</button>
-              <button type="button" role="tab" aria-selected="false" data-state="Blink">Blink</button>
-              <button type="button" role="tab" aria-selected="false" data-state="Sleep">Sleep</button>
-              <button type="button" role="tab" aria-selected="false" data-state="Greet">Greet</button>
-            </div>
-          </div>
-          <div class="parameter-grid" id="parameter-grid" role="tabpanel" aria-live="polite">
-            <p>正在读取可追溯参数…</p>
-          </div>
-          <p class="data-source" id="parameter-source">T2行为状态研究；原参数含义与测量日期待核。</p>
-        </div>
-      </section>
-
-      <section class="project-section" id="iteration" data-chapter="iteration">
-        <header class="section-heading reveal-block">
-          <p class="chapter-no">04 / Iteration &amp; decisions</p>
-          <h2>网格壳体：一条被验证的迭代分支。</h2>
-          <p class="translation" lang="en">The gridshell was a tested iteration and exhibition branch, rather than the final portfolio structure.</p>
-        </header>
-        <div class="iteration-grid">
-          <figure class="iteration-diagram reveal-media">
-            <img src="sample-assets/a05_t2final_p018.png" alt="从三支腿向四支腿发展以及网格壳体菱形变形逻辑的项目页" />
-            <figcaption>网格壳体变形与3支腿至4支腿的发展逻辑</figcaption>
-          </figure>
-          <article class="decision-notes reveal-block">
-            <ol>
-              <li><span>材料逻辑</span><strong>方格在剪切后形成菱形变形</strong><p lang="en">A square grid shifts toward a diamond under shear.</p></li>
-              <li><span>构型发展</span><strong>资料记录了从3支腿到4支腿的推进</strong><p lang="en">The T2 page documents a three-to-four-leg development.</p></li>
-              <li><span>展览应用</span><strong>网壳研究分支用于毕业展示，后续主体方案转向弹性网布</strong><p lang="en">The gridshell branch entered the degree-show context; the later main structure moved toward an elastic mesh.</p></li>
-            </ol>
-          </article>
-        </div>
-      </section>
-
-      <section class="project-section section-outcome" id="outcome" data-chapter="outcome">
-        <header class="section-heading reveal-block">
-          <p class="chapter-no">05 / Outcome, exhibition &amp; extension</p>
-          <h2>从原型到可追溯的设计判断。</h2>
-          <p class="translation" lang="en">From prototypes to traceable design decisions.</p>
-        </header>
-
-        <div class="outcome-grid">
-          <figure class="outcome-evidence reveal-media">
-            <img src="sample-assets/a07_t2final_p027.png" alt="竹构与网格壳体原型项目页" />
-            <figcaption>
-              <strong>竹构与网格壳体研究原型</strong>
-              <span>这一经过验证的网壳分支参与毕业展示；它不替代后续弹性网布主体。</span>
-              <span lang="en">This tested gridshell branch was shown in the degree-show context; it does not replace the later elastic-mesh main structure.</span>
-            </figcaption>
-          </figure>
-          <div class="evidence-status reveal-block">
-            <article>
-              <p class="status-label is-present">研究原型 / Research prototype</p>
-              <h3>材料、构型与响应行为被放进同一条验证链。</h3>
-              <p>切缝试验建立形变语言，构型对照记录支撑取舍，行为状态与数字界面让空间变化可配置、可讨论。</p>
-              <p lang="en">Kerf tests established a deformation language; configuration studies documented support decisions; behavioural states and the interface made change configurable and discussable.</p>
-            </article>
-            <article>
-              <p class="status-label is-present">项目延伸 / Project extension</p>
-              <h3>研究材料继续成为设计判断的工作对象。</h3>
-              <p>2026.10起的个人素材工作台把版本、筛选、并排比较、人工理由与备份串成连续流程；它与此前的团队研究分开记录。</p>
-              <p lang="en">From October 2026, the personal studio connects versions, filtering, side-by-side comparison, human reasoning and backup, recorded separately from the earlier team research.</p>
-            </article>
-          </div>
-        </div>
-
-        <section class="workbench-extension reveal-block" aria-labelledby="workbench-title">
-          <div class="extension-intro">
-            <p class="eyebrow">Personal extension · from 2026.10</p>
-            <h3 id="workbench-title">把项目复盘转成一个可操作的素材工作台</h3>
-            <p>BAMOR团队研究与后来的个人工具开发分开记录。工作台保留原始素材ID和来源，让筛选、AI初筛、人工取舍与备份成为连续流程。</p>
-            <p class="translation" lang="en">The UCL team research and the later personal tool are recorded separately. The workbench preserves asset IDs and sources across filtering, AI-assisted shortlisting, human decisions and backup.</p>
-          </div>
-          <ol class="workflow-preview">
-            <li><span>01</span><strong>素材目录</strong><small>Catalog by project, stage and content type</small></li>
-            <li><span>02</span><strong>用途筛选 / AI建议</strong><small>Purpose filters and real vision-model suggestions</small></li>
-            <li><span>03</span><strong>比较与人工取舍</strong><small>Compare 2–4 items and record reasons</small></li>
-            <li><span>04</span><strong>导出与备份</strong><small>CSV records and restorable JSON</small></li>
-          </ol>
-          <a class="primary-link extension-link" href="studio">进入BAMOR Design Studio <span>Open the workbench ↗</span></a>
-        </section>
+      <section class="portfolio-segment portfolio-final" aria-label="控制与安全、核心工作和个人成果">
+        <img src="media/portfolio/bamor-portfolio-04.png" width="1920" height="2400" alt="控制台、安全恢复、核心工作与个人成果的项目版面" loading="lazy" decoding="async" />
+        <nav class="portfolio-final__links" aria-label="项目结尾链接">
+          <a href="/" aria-label="项目网站，回到首页"><span class="sr-only">项目网站</span></a>
+          <a href="/" aria-label="完整展示视频，回到首页"><span class="sr-only">完整展示视频</span></a>
+          <a href="/" aria-label="完整研究作品集，回到首页"><span class="sr-only">完整研究作品集</span></a>
+        </nav>
       </section>
     </main>
-
-    <footer class="project-footer">
-      <p>BAMOR · UCL 2025—2026</p>
-      <p>UCL AD（RC2）Team1 Research-Bamor</p>
-      <a href="#top">回到顶部 / Back to top ↑</a>
-    </footer>
-
-    <script type="module" src="src/project.js"></script>
   </body>
 </html>
